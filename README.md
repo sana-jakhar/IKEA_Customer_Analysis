@@ -75,37 +75,36 @@ The business case is IKEA-themed, built on the public **Online Retail II** datas
 
 **Home**
 
-![Home](Dashboard_Screenshots/dashboard_1_home.png)
+![Home](Dashboard_Screenshots/01_Home_Page.png)
 
 **Business Overview: Revenue view**
 
-![Business Overview Revenue](Dashboard_Screenshots/dashboard_2_overview_revenue.png)
+![Business Overview Revenue](Dashboard_Screenshots/02_Business_Overview_Revenue.png)
 
 **Business Overview: Customer view**
 
-![Business Overview Customers](Dashboard_Screenshots/dashboard_3_overview_customers.png)
+![Business Overview Customers](Dashboard_Screenshots/03_Business_Overview_Customer.png)
 
 **RFM Analysis: Segment view**
 
-![RFM Segment](Dashboard_Screenshots/dashboard_4_rfm_segment.png)
+![RFM Segment](Dashboard_Screenshots/04_RFM_Analysis_Segment.png)
 
 **RFM Analysis: Country view**
 
-![RFM Country](Dashboard_Screenshots/dashboard_5_rfm_country.png)
+![RFM Country](Dashboard_Screenshots/05_RFM_Analysis_Country.png)
 
 ## Repository Structure
 
 ```
 ├── 00_Dataset/
-│   ├── Year_2009-2010.csv.gz        raw data, first year
-│   ├── Year_2010-2011.csv.gz        raw data, second year
-│   └── sample_data.csv              1,000-row preview of the cleaned data
-├── Dashboard_Screenshots/           dashboard pictures
-├── 01_SQL_Queries.sql               cleaning and quality checks
-├── 02_SQL_Cleaned_Data.csv.gz       output of the SQL step
-├── 03_Python_Analysis.ipynb         RFM scoring and segmentation
-├── 04_Python_Dashboard_Ready_Data.csv.gz   output of the Python step
-├── 05_Power_BI_Dashboard.pbix       interactive dashboard
+│   ├── Year_2009-2010.csv.gz              raw data, first year
+│   └── Year_2010-2011.csv.gz              raw data, second year
+├── Dashboard_Screenshots/                 dashboard pictures
+├── 01_SQL_Queries.sql                     cleaning and quality checks
+├── 02_SQL_Cleaned_Data.csv.gz             output of the SQL step
+├── 03_Python_Analysis.ipynb               RFM scoring and segmentation
+├── 04_Python_Dashboard_Ready_Data.csv.gz  output of the Python step
+├── 05_Power_BI_Dashboard.pbix             interactive dashboard
 └── README.md
 ```
 
@@ -115,8 +114,6 @@ The business case is IKEA-themed, built on the public **Online Retail II** datas
 2. Export the cleaned table to CSV (a ready copy is `02_SQL_Cleaned_Data.csv.gz`).
 3. Run `03_Python_Analysis.ipynb` to calculate RFM scores and segments. Update the database password in the first cell.
 4. Open `05_Power_BI_Dashboard.pbix` in Power BI Desktop.
-
-`sample_data.csv` is a small random sample for previewing the columns only. Running the notebook on it gives different results from the full data.
 
 ## Limitations
 
